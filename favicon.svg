@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-label="THE DOING KIND. TDK">
+  <title>THE DOING KIND. — TDK</title>
+  <!-- TDK official icon on paper: light plate so the mark stays visible on dark browser tabs -->
+  <rect width="480" height="480" fill="#F5F3EE"/>
+  <rect x="7.5" y="7.5" width="465" height="465" fill="none" stroke="#141414" stroke-width="15"/>
+  <circle cx="72.5" cy="72.5" r="17.5" fill="none" stroke="#FF5A1F" stroke-width="10"/>
+  <circle cx="72.5" cy="407.5" r="17.5" fill="none" stroke="#FF5A1F" stroke-width="10"/>
+  <circle cx="407.5" cy="72.5" r="17.5" fill="none" stroke="#FF5A1F" stroke-width="10"/>
+  <circle cx="407.5" cy="407.5" r="17.5" fill="none" stroke="#FF5A1F" stroke-width="10"/>
+  <path d="M121.85 320V186.4H96.15V160H177.55V186.4H151.85V320Z M190.75 320V160H231.35Q253.85 160 263.9 169.55Q273.95 179.1 274.35 201Q274.65 214.9 274.75 227.4Q274.85 239.9 274.75 252.4Q274.65 264.9 274.35 278.8Q273.95 300.8 263.9 310.4Q253.85 320 231.35 320ZM220.75 293.6H231.35Q237.65 293.6 240.95 290.7Q244.25 287.8 244.35 282.4Q244.65 271.7 244.8 261.1Q244.95 250.5 244.95 239.9Q244.95 229.3 244.8 218.65Q244.65 208 244.35 197.4Q244.25 192.1 240.95 189.25Q237.65 186.4 231.35 186.4H220.75Z M293.75 320V160H325.75L325.35 198.8L319.95 234.6H325.35L334.95 198.8L349.35 160H382.15L355.55 225.8L383.35 320H352.95L335.55 259L324.35 283.2V320Z" fill="#141414"/>
+</svg>
